@@ -3,7 +3,8 @@ while True:
     print("\n1.Add Contact")
     print("2.View Contacts")
     print("3.Search Contact")
-    print("4.Exit")
+    print("4.Delete Contact")
+    print("5.Exit")
  
     choice = input("Enter Choice:")
 
@@ -24,6 +25,18 @@ while True:
             print(name,":",contacts[name])
         else:
             print("Not found")
+
+    elif choice == '4':
+        name = input("Enter name to delete: ")
+        if name in contacts:
+            del contacts[name]
+            print("deleted")
+        else:
+            print("Not found")
+    
+    elif choice == '5':
+        break
+
   
     elif choice == '4':
         break
